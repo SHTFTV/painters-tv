@@ -44,11 +44,11 @@
     ]
   },
   {
-    "published": false,
+    "published": true,
     "slug": "paint-an-occupied-home-in-stages",
-    "date": "2026-12-09",
+    "date": "2026-12-14",
     "title": "Paint the house without moving out of it.",
-    "image": "/drywall.webp",
+    "image": "/images/occupied-home-painting.jpg",
     "excerpt": "Agree the room sequence, a place to live, and drying time before the first wall is opened up.",
     "parts": [
       [
