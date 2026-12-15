@@ -68,3 +68,22 @@ for (const route of ROUTES) {
   writeFileSync(outPath, page);
   console.log("prerendered", route, "->", path.relative(root, outPath));
 }
+
+ // Report only unpublished, fully packaged reserve items. Never export draft titles.
+{
+  const { createHash } = await import('node:crypto');
+  const readQueue = name => JSON.parse(readFileSync(path.join(root, 'src/data', name + '.json'), 'utf8'));
+  const used = new Set(readQueue('journal-live').map(row => row.slug));
+  let ready = 0;
+  for (const item of readQueue('journal-drip')) {
+    if (item.published || used.has(item.slug) || !item.imageSHA256 || !item.imageAlt || !item.imageCredit || !item.sources?.length || !item.parts?.length) continue;
+    if (!/^\/images\/journal\/[a-z0-9-]+\.jpg$/.test(item.image)) continue;
+    try {
+      const bytes = readFileSync(path.join(publicDir,item.image));
+      if (createHash('sha256').update(bytes).digest('hex') !== item.imageSHA256) continue;
+      used.add(item.slug);
+      ready++;
+    } catch { /* absent media is not inventory */ }
+  }
+  writeFileSync(path.join(publicDir,'editorial-stock.json'), JSON.stringify({ site:'painters.tv',ready,checkedAt:new Date().toISOString() }));
+}
