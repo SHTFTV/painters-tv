@@ -158,5 +158,98 @@
       ]
     ],
     "publishedAt": "2026-12-16T00:16:30+00:00"
+  },
+  {
+    "slug": "calculate-paint-quantity",
+    "date": "2026-12-16",
+    "title": "How Much Wall Paint Do You Need for Several Rooms?",
+    "image": "/images/journal/calculate-paint-quantity.jpg",
+    "imageAlt": "A man stretches a tape measure across a living-room wall above a table with a room plan.",
+    "imageCredit": "AI-generated illustration for Painters.tv.",
+    "imageWidth": 1536,
+    "imageHeight": 1024,
+    "imageSHA256": "e6fa46216e47818c8dca6690304fca63a082bdb4e699117c18d32f724b8de5b6",
+    "excerpt": "Measure the wall area you plan to paint, subtract the openings you are leaving alone, multiply by the number of coats and divide by the coverage printed for your chosen paint.",
+    "parts": [
+      [
+        "Before you start",
+        "Measure the wall area you plan to paint, subtract the openings you are leaving alone, multiply by the number of coats and divide by the coverage printed for your chosen paint. Combine rooms that share the same colour, product and sheen before rounding up to a quantity you can buy. Calculate ceilings, trim and primer separately. In the example below, three spaces have 951 square feet of paintable wall. Two coats use an estimated 4.76 large cans at a stated coverage of 400 square feet per can.\n\nThe useful figure to take to the shop is the unrounded amount for each finish. A result of 1.08 cans might lead you to buy a large can and a smaller matching container. Two large cans might make sense if a second hallway is next on the list. A note that simply says “buy two” loses the information behind that choice."
+      ],
+      [
+        "Start at one doorway with a tape and a sketch",
+        "Give each space a name and draw its outline. In a rectangular room with walls of the same height, add the four wall lengths to get the perimeter, then multiply by the height. A room 16 feet long and 12 feet wide has 56 feet of perimeter. At eight feet high, that gives 448 square feet of wall before deducting anything. The floor area is 192 square feet. Use that figure for a flat ceiling of the same shape only if it is part of the project.\n\nWrite each measurement down as you take it. Choose feet or metres and stay with that unit throughout the room. If you measure in feet and inches, remember that six inches is half a foot. A wall length of twelve feet six inches becomes 12.5 feet in a calculator. Treating it as 12.6 feet introduces an error before the paint enters the calculation. In metric units, record 245 centimetres as 2.45 metres when multiplying it by a length in metres.\n\nFor a room with a bay or an alcove, follow the wall around the recess, recording the short returns as individual pieces. Measure only the surfaces receiving the selected finish. A wide opening between the kitchen and dining room has no full wall through its centre. Block it out on the sketch so nobody later enters the length from a real-estate floor plan and counts an imaginary wall."
+      ],
+      [
+        "Which doors and windows should you subtract?",
+        "Measure the opening you are leaving unpainted, using a consistent boundary. If the wall paint stops at the outside edge of a broad casing, that edge is a sensible place to measure the deduction. If you plan to paint the casing with trim enamel, count its actual surfaces on a separate trim sheet. A door or window is a large enough feature to change the result. A light switch usually matters more to the painter doing the cutting in than to the person adding up the litres.\n\nConsider a large built-in wardrobe. Is the back wall inaccessible and staying as it is, or will the wardrobe come out before painting? Deduct the concealed area in the first case. Include it in the second. Ask the same question about the space behind a freestanding bookcase. “Furniture in the way” describes a temporary condition. The measurement should reflect the wall the painter will actually coat. Note the decision beside that room so someone comparing the sheet with a plan can follow it."
+      ],
+      [
+        "Work through three rooms in feet",
+        "Imagine the walls of a living room, bedroom and hall will all receive two finish coats. They have the same eight-foot height. The living room measures 16 by 12 feet and has 45 square feet of openings. Its wall perimeter is 56 feet. Multiplying by eight gives 448 square feet, and deducting 45 leaves 403. Record that result as the area for one coat. Enter the coat count in its own column.\n\nThe bedroom measures 12 by 11 feet. Its 46-foot perimeter gives 368 square feet of wall. Subtract 36 square feet for the measured openings and the bedroom contributes 332 square feet. The hall is 14 by four feet. Its 36-foot perimeter gives 288 square feet before deductions. Doorways account for 72 square feet, leaving 216. A hallway can have many interruptions. Measuring those doorways is more reliable than guessing from the floor area how much paint the walls take.\n\nAdd 403, 332 and 216. The three spaces total 951 square feet for one coat, or 1,902 square feet of application for two. Suppose the product you are considering gives a coverage range of 400 to 450 square feet per 3.79-litre container. Benjamin Moore’s Canadian REGAL Select brochure provides one example of that approximate range at the recommended film thickness. Consult the current data for the exact product and sheen you plan to buy. Different products can have different rates. [1]\n\nAt 400 square feet per container, divide 1,902 by 400 to get 4.755. At 450, the result is about 4.23. Five full containers would cover the calculated requirement at either end of this example if the same finish goes everywhere and actual coverage falls within the stated range. Write both the assumed rate and the result on the shopping sheet. A painter can then tell you whether a particular wall condition makes the assumption optimistic."
+      ],
+      [
+        "The same estimate in square metres and litres",
+        "One square foot equals approximately 0.092903 square metres. The three rooms therefore have about 88.35 square metres of net wall area. Two coats give 176.70 square metres of application. The same Canadian product brochure lists approximately 37.2 to 41.8 square metres per 3.79 litres. Dividing 176.70 by 37.2 gives about 4.75 containers, or roughly 18 litres. Five 3.79-litre containers supply 18.95 litres. Small differences in intermediate results come from rounding the published metric and customary figures. [1, 2]\n\nCheck the unit after the coverage number. A label might report square metres per litre or square metres per whole container. Those are different divisors. If a hypothetical paint covers ten square metres per litre, 176.70 square metres requires 17.67 litres before purchase rounding. If the label says 37.2 square metres per container, the same division produces a count of containers instead. Keeping the unit attached to each number prevents a costly double multiplication at the store."
+      ],
+      [
+        "Group colours before rounding the order",
+        "Now make the hall a different colour. The living room and bedroom share 735 square feet of wall. With two coats they need 1,470 square feet of application, or 3.675 of the example containers at the lower coverage rate. Four full containers are a plausible order for that colour. The hall needs 432 square feet of application, or 1.08 containers of its own colour. Surplus living-room paint cannot complete the hall in its approved finish.\n\nAsk the supplier which container sizes it can tint in the exact product, sheen and colour. A matching smaller container could cover the hall’s fractional requirement. Compare that combination with the cost and usefulness of a second full container. If the family expects frequent hall touch-ups, some reserve may be useful. If the hall is changing colour again next year, buying the smallest practical combination might make better sense. Either decision starts with knowing the calculated difference.\n\nPay attention when two rooms use the same colour name in different finishes. A flat ceiling and an eggshell wall belong on separate order lines even if they share a tint code. So do two different product lines in the same colour. Benjamin Moore’s calculator recommends adding the area of rooms using the same colour and treats its calculation as a rough estimate affected by application conditions. Taking the extra step of grouping by product and sheen helps make that combined figure usable. [3]"
+      ],
+      [
+        "When should you change the coverage assumption?",
+        "Ask which surfaces differ from the ones you used to choose the rate. Newly repaired areas, textured walls or a large colour transition may call for a different coating plan. Take a photograph and describe the condition to the painter or product supplier. Agree whether a primer is needed, whether it will cover the entire wall or just selected areas and how many finish coats to allow. Calculate each material against the area receiving it. An extra litre of finish paint cannot serve as a substitute for a specified primer.\n\nA test on a representative wall can give you information about appearance as well as quantity. Record the measured area, the product and the amount used as closely as practical. A little sample pot used for choosing a colour may differ from the actual finish product. Where the result will guide a large purchase, have the painter explain what the trial can establish. The manufacturer’s rate remains a planning input, and the observed finish helps you decide whether the proposed system meets the desired result. [1, 3]"
+      ],
+      [
+        "How do you count a single accent wall?",
+        "Give the accent wall its own line and take its measured area out of the main colour. Suppose the family chooses a 12-foot-wide bedroom wall that is eight feet high and has no openings. Its 96 square feet already sit inside the 332-square-foot bedroom total. For two coats, subtract 192 square feet of application from the living-room and bedroom colour and assign those 192 square feet to the accent colour. The total wall area of the house stays exactly the same. Only the mix of products on the order has changed.\n\nThis also gives you a quick cross-check when someone revises the colours. Add the one-coat areas across every colour. If they no longer total 951 square feet, look for a wall entered on both lines or a doorway deducted twice. If the areas match but the quantity of paint rises, check the coat counts, coverage rates and package rounding. Splitting a small project into several colours can leave more paint in partly used cans even when the measured walls and the number of coats stay identical."
+      ],
+      [
+        "Keep confusing shapes visible on the sheet",
+        "For a sloping wall with a straight top edge and a level floor, you can split it into a rectangle and a triangle. Suppose a ten-foot-wide wall is eight feet high at one end and twelve feet at the other. The lower rectangle has 80 square feet. Above it sits a triangle ten feet wide and four feet high, with an area of 20 square feet. Together they contribute 100 square feet before openings. Label the shape on the sketch so the same triangle does not appear in the ceiling total.\n\nFor a long stairwell with landings, break the elevation into sections you can describe and measure safely. A dimension you cannot obtain from a safe position belongs on a list for the contractor to verify. The quantity and the cost of access are different questions. A high wall may consume a modest amount of paint while taking considerably more effort to reach. Keeping access notes separate from surface area allows the painter to account for both without inflating the number of cans as a proxy for labour.\n\nCheck what happens if the smallest bedroom changes colour after the order is placed. Move its wall area out of the shared colour total and work out the cans separately. The total area in the house stays the same, but rounding two smaller purchases can leave you buying more paint. That is a good reason to settle the colour schedule before placing the order."
+      ],
+      [
+        "Take a working order to the paint counter",
+        "Bring one line per finish showing the rooms, net wall area, coat count, coverage assumption and unrounded amount. Add the sizes you expect to purchase and any reserve you want for touch-ups. Let the seller identify a package-size issue before tinting. Confirm how it handles returns on tinted material before buying extras. A colour chip or photograph of the approved label also helps when several similar whites appear on the same order.\n\nFinally, record how much remains after the first group of rooms. If the living room uses materially more than expected, revisit the bedroom and hall estimates before opening every container. Check which dimensions, coat counts or product assumptions changed. If you have a partly used can when the work is finished, mark the room and surface it served alongside the manufacturer’s label. Years later, the most useful number on the old worksheet may be the product and finish associated with the wall you need to repair."
+      ],
+      [
+        "Should I combine all the room measurements before ordering?",
+        "Measure each room separately first, and keep a line for any accent wall. Combine areas only where the paint product, colour, sheen and coat plan are the same. That keeps a small separate order from disappearing into the quantity for the main colour."
+      ],
+      [
+        "Which openings should I subtract from the wall area?",
+        "Subtract an opening when its size is worth measuring and you will leave it unpainted. Keep an opening list beside the room sketch so you can reconcile the calculation. Measure any doors, trim or other surfaces you will paint as their own groups."
+      ],
+      [
+        "How do I calculate paint for a wall with a sloped ceiling?",
+        "Divide the wall sketch into shapes you can measure, such as a rectangle with a triangle above it. Add their areas and flag any difficult edge on the worksheet. Share the sketch with the paint counter if you need help checking the estimate."
+      ],
+      [
+        "Can I use the same coverage figure for every room?",
+        "Start with the technical sheet for the coating you will buy. Ask the supplier about walls that are unusually porous, textured or patched and about changes to the intended coat plan. Record any different assumption on the affected room line."
+      ],
+      [
+        "How do I keep primer out of the topcoat count?",
+        "Create a separate row for the places that need primer and apply the primer product’s own coverage and coat instructions. If the job includes spot priming, record those surfaces separately so you can see how much is assigned to preparation."
+      ],
+      [
+        "What information should I take to the paint counter?",
+        "Bring the area for each colour and finish, the intended coat count and your notes on repairs, texture and primer. Ask the supplier to review the calculation and the available package sizes before you round the purchase up."
+      ]
+    ],
+    "sources": [
+      [
+        "Benjamin Moore Canada, REGAL Select Interior product brochure and coverage table",
+        "https://media.benjaminmoore.com/WebServices/prod/FinalProductAssets/production/SellSheets/Regal_Select_IntBrochure_CE.pdf#page=4"
+      ],
+      [
+        "National Institute of Standards and Technology, Handbook 44, Appendix C, General Tables of Units of Measurement",
+        "https://www.nist.gov/system/files/documents/2024/01/14/NIST%20HB%2044%202024%20Appendix%20C%20General%20Tables%20of%20Units%20of%20Measurement.pdf#page=15"
+      ],
+      [
+        "Benjamin Moore Canada, Paint calculator and estimate assumptions",
+        "https://www.benjaminmoore.com/en-ca/paint-calculator"
+      ]
+    ],
+    "publishedAt": "2026-12-16T21:09:22Z"
   }
 ]
