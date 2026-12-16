@@ -87,3 +87,22 @@ for (const route of ROUTES) {
   }
   writeFileSync(path.join(publicDir,'editorial-stock.json'), JSON.stringify({ site:'painters.tv',ready,checkedAt:new Date().toISOString() }));
 }
+
+// Use the public journal only. Date-only history stays in its original form on
+// the pages, with no invented publication times in the RSS feed.
+{
+  const live = JSON.parse(readFileSync(path.join(root, 'src/data/journal-live.json'), 'utf8'));
+  const escapeXml = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
+  const items = live.slice().reverse().map(row => {
+    const url = 'https://painters.tv/journal/' + row.slug;
+    const stamp = row.publishedAt ? '<pubDate>' + new Date(row.publishedAt).toUTCString() + '</pubDate>' : '';
+    return '<item><title>' + escapeXml(row.title) + '</title><link>' + escapeXml(url) +
+      '</link><guid isPermaLink="true">' + escapeXml(url) + '</guid>' + stamp +
+      '<description>' + escapeXml(row.excerpt) + '</description></item>';
+  });
+  writeFileSync(path.join(publicDir, 'rss.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n' +
+    '<rss version="2.0"><channel><title>Painters.tv Journal</title><link>https://painters.tv/journal</link>' +
+    '<description>Painting guides for homes and businesses</description>\n' +
+    items.join('\n') + '\n</channel></rss>\n');
+}

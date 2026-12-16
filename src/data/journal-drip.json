@@ -92,9 +92,9 @@
     ]
   },
   {
-    "published": false,
+    "published": true,
     "slug": "toronto-condo-painting-logistics",
-    "date": "",
+    "date": "2026-12-15",
     "title": "Painting a Toronto Condo: A Handoff From Building Manager to Painter",
     "image": "/images/journal/toronto-condo-painting-logistics.jpg",
     "imageAlt": "A painter and a building representative discuss a covered cart beside a padded service elevator.",
@@ -186,7 +186,8 @@
         "City of Toronto, Household hazardous waste",
         "https://www.toronto.ca/services-payments/recycling-organics-garbage/household-hazardous-waste/"
       ]
-    ]
+    ],
+    "publishedAt": "2026-12-16T00:16:30+00:00"
   },
   {
     "published": false,
